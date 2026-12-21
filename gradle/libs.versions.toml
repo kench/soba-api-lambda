@@ -1,9 +1,9 @@
 # Versions for soba-api-lambda. Every dependency and plugin version lives here, as in Helios.
 [versions]
 aws-lambda-core = "1.4.1"
-aws-lambda-events = "3.16.1"
+aws-lambda-events = "3.17.0"
 aws-lambda-log4j2 = "1.6.5"
-aws-sdk = "2.60.4"
+aws-sdk = "2.61.3"
 checkstyle = "14.4.0"
 crac = "1.5.0"
 dagger = "2.61"
